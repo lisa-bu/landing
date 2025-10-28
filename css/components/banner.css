@@ -1,0 +1,26 @@
+.banner{
+  background-image: url(https://eurasia.travel/wp-content/uploads/2024/09/kyrgyzstan-nature-3-1024x683.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 200px 0;
+}
+
+.banner-container{
+  width: 800px;
+  margin: 0 auto;
+  color: #1c0000;
+  font-size: larger;
+  font-weight: bold;
+}
+
+.button{
+  display: inline-block;
+  background-color: #1c0000;
+  padding: 16px 36px;
+  border-radius: 50px;
+  color: white;
+}
+
+.button:hover{
+  background-color: maroon;
+}
